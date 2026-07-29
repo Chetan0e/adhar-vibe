@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" class="text-size-base">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help & Accessibility — ADHIKAR</title>
+  <meta name="description" content="Get help navigating ADHIKAR, using screen readers, adjusting font sizes, understanding eligibility results, and accessing official portals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- Skip Link -->
+<a href="#main-content" class="skip-link" data-i18n="access.skip">Skip to main content</a>
+
+<!-- Drawer Overlay -->
+<div id="mobile-nav-overlay" class="drawer-overlay" hidden></div>
+
+<!-- Mobile Nav Drawer -->
+<nav id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+  <div class="drawer-header">
+    <a href="index.html" class="logo" style="text-decoration:none">
+      <div class="logo-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">ADHIKAR</span>
+        <span class="logo-name-devanagari">अधिकार</span>
+      </div>
+    </a>
+    <button class="drawer-close" id="drawer-close" aria-label="Close navigation">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 6 6 18M6 6l12 12"/>
+      </svg>
+    </button>
+  </div>
+  <div class="drawer-nav" role="list">
+    <a href="index.html" class="drawer-nav-link" role="listitem">Home</a>
+    <a href="schemes.html" class="drawer-nav-link" role="listitem">Find Schemes</a>
+    <a href="eligibility.html" class="drawer-nav-link" role="listitem">Eligibility Check</a>
+    <a href="saved.html" class="drawer-nav-link" role="listitem">Saved</a>
+    <a href="help.html" class="drawer-nav-link active" role="listitem">Help</a>
+  </div>
+  <a href="eligibility.html" class="drawer-cta">Check Eligibility</a>
+</nav>
+
+<!-- Site Header -->
+<header class="site-header" role="banner">
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-info">
+        <span class="topbar-title">Government Schemes Discovery Platform</span>
+        <span class="topbar-hindi">भारत सरकार की योजनाएँ खोजें</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="topbar-btn active" data-lang-toggle="en">English</button>
+        <button class="topbar-btn" data-lang-toggle="hi">हिन्दी</button>
+        <button class="topbar-btn" data-lang-toggle="mr">मराठी</button>
+        <div class="topbar-divider" aria-hidden="true"></div>
+        <div class="text-size-controls">
+          <button class="text-size-btn" data-textsize="decrease">A-</button>
+          <button class="text-size-btn" data-textsize="reset">A</button>
+          <button class="text-size-btn" data-textsize="increase">A+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="ADHIKAR — Go to homepage">
+        <div class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">ADHIKAR</span>
+          <span class="logo-name-devanagari">अधिकार</span>
+          <span class="logo-tagline">Government Scheme Discovery</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="schemes.html" class="nav-link">Find Schemes</a></li>
+        <li><a href="eligibility.html" class="nav-link">Eligibility Check</a></li>
+        <li>
+          <a href="saved.html" class="nav-link" style="position:relative">
+            Saved
+            <span id="saved-count-badge" style="position:absolute;top:-4px;right:-10px;background:var(--color-accent);color:white;font-size:10px;border-radius:10px;padding:1px 5px;display:none"></span>
+          </a>
+        </li>
+        <li><a href="help.html" class="nav-link active">Help</a></li>
+      </ul>
+
+      <div style="display:flex;align-items:center;gap:0.5rem">
+        <a href="eligibility.html" class="nav-cta">Check Eligibility</a>
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content" class="page-main">
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Help & Accessibility Guide</h1>
+      <p>How to use ADHIKAR, accessibility controls, and platform support.</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <div class="container content-page">
+    <div class="content-page-inner">
+
+      <section class="mb-12">
+        <h2>How to Use Adhikar</h2>
+        <div class="grid-2 mb-6">
+          <div class="card p-6">
+            <h3 class="text-lg font-bold mb-2">1. Browse Schemes</h3>
+            <p class="text-sm text-secondary">Visit the <a href="schemes.html">Find Schemes</a> page to search by keyword or filter by Ministry, State, Category, and Beneficiary type.</p>
+          </div>
+          <div class="card p-6">
+            <h3 class="text-lg font-bold mb-2">2. Check Eligibility</h3>
+            <p class="text-sm text-secondary">Use our 5-step <a href="eligibility.html">Eligibility Questionnaire</a> to instantly view matching schemes customized to your profile.</p>
+          </div>
+          <div class="card p-6">
+            <h3 class="text-lg font-bold mb-2">3. Save & Compare</h3>
+            <p class="text-sm text-secondary">Click the bookmark icon on any scheme to save it, or compare up to 3 schemes side-by-side on the <a href="compare.html">Compare</a> page.</p>
+          </div>
+          <div class="card p-6">
+            <h3 class="text-lg font-bold mb-2">4. Apply on Official Portal</h3>
+            <p class="text-sm text-secondary">Review document lists and click "Official Portal ↗" to safely apply directly on government sites.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="accessibility" class="mb-12">
+        <h2>Accessibility Features</h2>
+        <p>Adhikar is designed to comply with <strong>WCAG 2.2 Level AA guidelines</strong> so all citizens can access public information seamlessly.</p>
+
+        <div class="accordion-item mt-4">
+          <button class="accordion-trigger" aria-expanded="false">
+            <h4>Text Resizing Controls</h4>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content"><div class="accordion-inner"><div class="accordion-body">Use the <strong>A-</strong>, <strong>A</strong>, and <strong>A+</strong> buttons in the top bar to adjust text sizes across the entire website without breaking page layouts.</div></div></div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <h4>Keyboard Navigation</h4>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content"><div class="accordion-inner"><div class="accordion-body">You can navigate the site entirely using your keyboard:
+            <ul style="margin-top:0.5rem">
+              <li><strong>Tab / Shift+Tab:</strong> Move focus between interactive elements.</li>
+              <li><strong>Enter / Space:</strong> Activate buttons, cards, and links.</li>
+              <li><strong>Escape:</strong> Close search suggestions, drawers, and modal dialogs.</li>
+              <li><strong>Skip to main content:</strong> Press Tab on page load to skip navigation header.</li>
+            </ul>
+          </div></div></div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <h4>Screen Reader Compatibility</h4>
+            <svg class="accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content"><div class="accordion-inner"><div class="accordion-body">All pages feature semantic HTML5 headings, ARIA landmarks, live regions for notifications, and descriptive image alternatives.</div></div></div>
+        </div>
+      </section>
+
+      <section class="mb-12">
+        <h2>Reporting Inaccurate Data</h2>
+        <p>If you discover outdated scheme details or broken official links, please check the official government portal listed on the scheme detail page. You can also clear your saved preferences anytime on the <a href="saved.html">Saved Schemes</a> page.</p>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-disclaimer-box">
+      <p><strong>Important Notice:</strong> Adhikar is a civic information platform. It is not affiliated with, endorsed by, or a substitute for official Government of India websites. Always verify from official sources before applying.</p>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+          <div class="logo-text"><span class="logo-name">ADHIKAR</span><span class="logo-name-devanagari">अधिकार</span></div>
+        </a>
+        <p class="footer-brand-desc">Adhikar helps citizens discover public schemes. Not a Government of India website.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Schemes</h4>
+        <ul class="footer-links">
+          <li><a href="schemes.html?category=education" class="footer-link">Education</a></li>
+          <li><a href="schemes.html?category=agriculture" class="footer-link">Agriculture</a></li>
+          <li><a href="schemes.html?category=healthcare" class="footer-link">Healthcare</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul class="footer-links">
+          <li><a href="eligibility.html" class="footer-link">Eligibility Check</a></li>
+          <li><a href="saved.html" class="footer-link">Saved Schemes</a></li>
+          <li><a href="compare.html" class="footer-link">Compare</a></li>
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="help.html" class="footer-link">Help</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="about.html#privacy" class="footer-link">Privacy Policy</a></li>
+          <li><a href="about.html#disclaimer" class="footer-link">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-bottom-text">© 2024 ADHIKAR. Civic information platform. Not affiliated with Government of India.</p>
+    </div>
+  </div>
+</footer>
+
+<div id="offline-notice" class="offline-notice" role="alert">You appear to be offline.</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
